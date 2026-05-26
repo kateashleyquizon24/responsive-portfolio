@@ -1,0 +1,113 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #ffd6e8;
+    color: #4a2c3a;
+    padding: 20px;
+}
+
+/* HEADER */
+header{
+    background: #ffb6d5;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+header h1{
+    margin-bottom: 10px;
+}
+
+nav a{
+    color: #b03060;
+    text-decoration: none;
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+/* CARDS */
+.card,
+.movies{
+    background: #fff0f6;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 2px solid #ff9ec7;
+}
+
+/* PROFILE */
+.profile{
+    text-align: center;
+}
+
+.profile img{
+    width: 180px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    border: 3px solid #ff69b4;
+}
+
+/* LISTS */
+ul, ol{
+    padding-left: 20px;
+}
+
+li{
+    margin: 8px 0;
+}
+
+/* FORM */
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ff9ec7;
+    border-radius: 5px;
+}
+
+/* BUTTON */
+button{
+    background: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #e754a0;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    margin-top: 20px;
+    padding: 15px;
+    background: #ffb6d5;
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media(max-width:600px){
+
+    body{
+        padding: 10px;
+    }
+
+    nav a{
+        display: block;
+        margin: 10px 0;
+    }
+
+    .profile img{
+        width: 140px;
+    }
+}
